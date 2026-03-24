@@ -1,0 +1,29 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Builds C++ / CMake
+windows/receiver/build/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/compile_commands.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Xcode (donnees locales)
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Projet Xcode genere par XcodeGen (regenere avec: cd ios && xcodegen generate)
+ios/*.xcodeproj/
+ios/*.xcworkspace/

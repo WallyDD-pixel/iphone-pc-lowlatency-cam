@@ -1,0 +1,24 @@
+name: LowLatencyCam
+options:
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.warren.lowlatencycam
+    SWIFT_VERSION: "5.0"
+targets:
+  LowLatencyCam:
+    type: application
+    platform: iOS
+    sources:
+      - App
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: LowLatencyCam
+        INFOPLIST_KEY_NSMainStoryboardFile: ""
+        INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
+        INFOPLIST_KEY_NSPrincipalClass: ""
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: "YES"
+        INFOPLIST_KEY_UIRequiresFullScreen: "YES"
+        INFOPLIST_KEY_NSCameraUsageDescription: Utilise la camera pour streamer vers le PC.
